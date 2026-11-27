@@ -9,7 +9,7 @@ rasp pin21 - bread bord 11c
 モーター - 青い基盤(接続済み)
 rasp pinx ラズパイのpin xの隣にぶっ指してる。
 青い基盤(PCA9685 16-channel 12-bit PWM-Driver) Max 6V
-青い基盤GND -- rasp pin38(bread bord28b)GND
+青い基盤GND -- rasp pin38(breadbord-Rhine28a)GND
 青い基盤SCL -- rasp pin2(bread bord29i)gp1
 青い基盤SDA -- rasp pin1(bread bord30i)gp0
 青い基盤VCC -- rasp pin36?(bread bord 縦線プラス)(ブレッドボードの+線)3.3v
@@ -35,17 +35,24 @@ rasp pinx ラズパイのpin xの隣にぶっ指してる。
 {bread bord5g(bread bord5f -- 抵抗 -- bread bord7f | bread bord7g --
 ジャンパー線 -- bread bord1li)gp15
 (bread bord7h -- 抵抗-breadbord+Rhine(7の横))}
-超音波Gnd -- rasp pin38(bread bord28a)
+超音波Gnd -- rasp pin38(breadbord-Rhine29a)
 
 温度センサー(raspyで動作確認済み)
 温度白線 -- breadbord j側の+Rhine(30横) GND
 温度赤線 -- breadbord a側の+Rhine 3.3v給電
 温度黄線 -- rasp pin21(breadbord 11b(breadbordl la -- プルアップ抵抗 -- breadbord
-+Rhine(11横))}GP16
++Rhine(11横)))GP16
+
+湿潤センサー（水分センサ）
+温度黒線 -- breadbord a側の-Rhine(26a横) 
+温度赤線 -- breadbord a側の+Rhine 3.3v給電(29a側)
+温度黄線 -- rasp pin31(breadbord 21b)
 
 他
 rasp pin18(breadbord13i) -- ジャンパー線 -- breadbord+Rhine(13横)
 rasp pin36(breadbord26b) -- ジャンパー線 -- breadbord+Rhine(26横)
+rasp pin38(breadbord28b) -- ジャンパー線 -- breadbord-Rhine(30a横)
+
 
 
 結合  

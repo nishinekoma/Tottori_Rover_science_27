@@ -26,3 +26,9 @@ PCA9685 16-channel 12-bit PWM-Driver
 
 メイン機体とscienceの機体
   
+26_1130
+  全体　40kg未満にする
+  分光センサーを追加する
+  予算：
+  
+　

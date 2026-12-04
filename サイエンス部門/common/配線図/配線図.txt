@@ -17,8 +17,8 @@ rasp pinx ラズパイのpin xの隣にぶっ指してる。
 青い基盤OE --
 
 青い基盤の緑の２本差すところ -- 外部給電(5.5V)?????  
-青い基盤channel0 -- GWS S35 STD MADE IN TAIWAN（３６０度回転）
-青い基盤channel4 -- Tower Pro MG996R DiGi Hi TORQUE(１８０度回転のみ)
+青い基盤channel0 -- 2000 Series Dual Mode Servo (３６０連続回転　6.0V：21.6 kgf·cm)
+青い基盤channel4 -- Tower Pro MG996R DiGi Hi TORQUE(１８０度回転のみ　6.0V：21.6 kgf·cm)
 青い基盤channel8 --  Tower ProTM Micro Servo Digtal 9g  SG90(１８０度回転のみ)
 
 モーターと青い基盤の位置

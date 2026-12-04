@@ -20,7 +20,7 @@ PULSE_0_DEG_US = 571
 PULSE_180_DEG_US = 2411
 
 HOLD_SECONDS = 1.5
-CYCLES = 2
+CYCLES = 1
 
 START_MS = time.ticks_ms()
 

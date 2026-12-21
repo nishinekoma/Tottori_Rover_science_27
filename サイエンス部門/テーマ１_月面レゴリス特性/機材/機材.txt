@@ -1,0 +1,21 @@
+温度センサー
+  https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6F3U
+  ODSeven　ODS051
+  DS18B20防水型 デジタル温度センサープローブ ラズパイ用
+  動作電圧: 3.0V ～ 5.5V
+  配線:
+  赤 (VCC)
+  黄色 (DATA)
+  黒 (GND)
+  ケーブル長: 約100 cm
+  動作温度範囲: -55°C ～ +125°C (-67°F ～ +257°F)
+  保管温度範囲: -55°C ～ +125°C (-67°F ～ +257°F)
+  精度(-10°C ～ +85°Cの範囲内): ±0.5°C
+
+水センサー
+  Capacitive Soil MoistureSensorv1.2
+  特性評価：https://pmc.ncbi.nlm.nih.gov/articles/PMC7348898/
+  
+モーター（シャフト機構）
+  青い基盤channel0 -- 2000 Series Dual Mode Servo (25-2, Torque)(３６０連続回転　6.0V：21.6 kgf·cm)
+

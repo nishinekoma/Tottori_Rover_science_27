@@ -1,0 +1,17 @@
+
+
+
+
+参考文献
+① Calibration and Validation of a Low-Cost Capacitive Moisture Sensor to Integrate the Automated Soil Moisture Monitoring System（2019）
+最優先で参考
+SEN0193を含む低価格静電容量式センサーの校正研究。乾燥土壌に水を段階的に加え、質量含水率とセンサー出力を比較している。試料を密閉して24時間置く方法も参考になる。
+https://www.mdpi.com/2077-0472/9/7/141
+② Characterization of Low-Cost Capacitive Soil Moisture Sensors for IoT Networks（2020）
+砂の実験に参考
+シリカ砂を用いて、砂の量・容器の条件・水分量を変えながらセンサーの特性を調査している。今回の容器選びや砂の詰め方を考えるうえで有用。
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7348898/
+
+
+Capacitive Soil MoistureSensorv1.2
+  特性評価paper：https://pmc.ncbi.nlm.nih.gov/articles/PMC7348898/

@@ -16,7 +16,7 @@ from motor import (
 )
 
 from distance import get_stable_distance
-from temperature import measure_until_stable
+from サイエンス部門.テーマ１_月面レゴリス特性.programs.temperature import measure_until_stable
 
 
 # ===== 動作設定 =====
